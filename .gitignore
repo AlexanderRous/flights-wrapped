@@ -1,0 +1,5 @@
+/private/
+/flights*.csv
+*.mp4
+__pycache__/
+.pytest_cache/
